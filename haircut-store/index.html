@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Clip & Co — simple haircut store website. Book appointments, view services, and browse the gallery." />
+    <title>Clip & Co — Haircuts & Grooming</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#services">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand" aria-label="Clip and Co">
+          <div class="brand-mark" aria-hidden="true">C</div>
+          <div>
+            <div class="brand-name">Clip &amp; Co</div>
+            <div class="brand-tag">Haircuts • Fades • Styling</div>
+          </div>
+        </div>
+
+        <nav class="nav" aria-label="Primary">
+          <a href="#services">Services</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#book">Book</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <button class="btn btn-ghost" id="refreshGalleryBtn" type="button">Refresh gallery</button>
+          <a class="btn btn-primary" href="#book">Book now</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-label="Hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <h1>Clean cuts. Zero fuss.</h1>
+            <p>
+              A simple haircut store site with services, pricing, gallery photos, and a demo booking form.
+              Perfect as a starter template.
+            </p>
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="#book">Book an appointment</a>
+              <a class="btn btn-ghost" href="#services">Explore services</a>
+            </div>
+            <div class="pill-row" aria-label="Highlights">
+              <div class="pill">Walk-ins welcome</div>
+              <div class="pill">Online booking</div>
+              <div class="pill">Same-day slots</div>
+            </div>
+          </div>
+
+          <div class="hero-card" role="region" aria-label="Featured">
+            <div class="hero-media">
+              <img id="heroImg" alt="Haircut photo" width="1200" height="900" loading="eager" />
+            </div>
+            <div class="hero-card-body">
+              <div class="kicker">Today’s special</div>
+              <div class="hero-special">
+                <div>
+                  <div class="h2">Cut + Wash</div>
+                  <div class="muted">30–40 min • Includes styling</div>
+                </div>
+                <div class="price">$35</div>
+              </div>
+              <div class="meta-row" aria-label="Perks">
+                <div class="chip">Free neckline cleanup</div>
+                <div class="chip">Style consult</div>
+                <div class="chip">Card / cash</div>
+              </div>
+              <a class="btn btn-primary btn-full" href="#book">Grab a slot</a>
+              <p class="fineprint">Demo site — booking does not send real emails.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="services" aria-label="Services">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2>Services</h2>
+              <p class="muted">Choose what you need. We’ll take it from there.</p>
+            </div>
+          </div>
+
+          <div class="cards">
+            <article class="card">
+              <div class="card-title">
+                <div class="name">Classic Cut</div>
+                <div class="badge">$25</div>
+              </div>
+              <p class="muted">Scissor or clipper cut, finished with a clean neckline.</p>
+              <div class="meta-row">
+                <div class="chip">30 min</div>
+                <div class="chip">Any hair type</div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-title">
+                <div class="name">Fade + Lineup</div>
+                <div class="badge">$35</div>
+              </div>
+              <p class="muted">Low/mid/high fade with crisp edges and styling.</p>
+              <div class="meta-row">
+                <div class="chip">40 min</div>
+                <div class="chip">Skin fade</div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-title">
+                <div class="name">Beard Trim</div>
+                <div class="badge">$18</div>
+              </div>
+              <p class="muted">Shape, trim, and tidy. Optional hot towel add-on.</p>
+              <div class="meta-row">
+                <div class="chip">20 min</div>
+                <div class="chip">Detailing</div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-title">
+                <div class="name">Kids Cut</div>
+                <div class="badge">$20</div>
+              </div>
+              <p class="muted">Quick, calm, and clean — with breaks if needed.</p>
+              <div class="meta-row">
+                <div class="chip">25 min</div>
+                <div class="chip">Ages 3–12</div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="pricing" aria-label="Pricing">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2>Pricing</h2>
+              <p class="muted">Simple, transparent, no surprises.</p>
+            </div>
+          </div>
+
+          <div class="pricing">
+            <div class="price-card">
+              <div class="kicker">Starter</div>
+              <div class="h2">Quick Clean-up</div>
+              <div class="price-big">$18</div>
+              <ul>
+                <li>Neckline + sideburns</li>
+                <li>Beard edge touch-up</li>
+                <li>15–20 minutes</li>
+              </ul>
+              <a class="btn btn-ghost btn-full" href="#book">Book Starter</a>
+            </div>
+
+            <div class="price-card featured">
+              <div class="kicker">Most popular</div>
+              <div class="h2">Cut + Style</div>
+              <div class="price-big">$35</div>
+              <ul>
+                <li>Fade or classic cut</li>
+                <li>Wash + styling</li>
+                <li>30–40 minutes</li>
+              </ul>
+              <a class="btn btn-primary btn-full" href="#book">Book Popular</a>
+            </div>
+
+            <div class="price-card">
+              <div class="kicker">Premium</div>
+              <div class="h2">Cut + Beard</div>
+              <div class="price-big">$48</div>
+              <ul>
+                <li>Cut + beard trim</li>
+                <li>Hot towel finish</li>
+                <li>45–55 minutes</li>
+              </ul>
+              <a class="btn btn-ghost btn-full" href="#book">Book Premium</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="gallery" aria-label="Gallery">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2>Gallery</h2>
+              <p class="muted">Random photos load each time (great for demos).</p>
+            </div>
+          </div>
+          <div class="gallery" id="galleryGrid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="book" aria-label="Book appointment">
+        <div class="container">
+          <div class="book-grid">
+            <div>
+              <h2>Book an appointment</h2>
+              <p class="muted">
+                This is a demo form. It validates input and shows a confirmation message (no real backend).
+              </p>
+              <div class="notice" role="note">
+                Tip: Want real booking? I can add email delivery, an admin calendar, and Stripe deposits.
+              </div>
+            </div>
+
+            <form class="form" id="bookingForm">
+              <label class="field">
+                <span>Name</span>
+                <input id="nameInput" type="text" autocomplete="name" placeholder="Alex" required />
+              </label>
+
+              <label class="field">
+                <span>Phone</span>
+                <input id="phoneInput" type="tel" autocomplete="tel" placeholder="(555) 123-4567" required />
+              </label>
+
+              <label class="field">
+                <span>Service</span>
+                <select id="serviceSelect" required>
+                  <option value="Classic Cut">Classic Cut</option>
+                  <option value="Fade + Lineup">Fade + Lineup</option>
+                  <option value="Beard Trim">Beard Trim</option>
+                  <option value="Kids Cut">Kids Cut</option>
+                  <option value="Cut + Beard (Premium)">Cut + Beard (Premium)</option>
+                </select>
+              </label>
+
+              <div class="two-col">
+                <label class="field">
+                  <span>Date</span>
+                  <input id="dateInput" type="date" required />
+                </label>
+                <label class="field">
+                  <span>Time</span>
+                  <input id="timeInput" type="time" required />
+                </label>
+              </div>
+
+              <label class="field">
+                <span>Notes (optional)</span>
+                <textarea id="notesInput" rows="3" placeholder="Anything we should know?"></textarea>
+              </label>
+
+              <button class="btn btn-primary btn-full" type="submit">Confirm booking (demo)</button>
+              <p class="fineprint" id="formFineprint">
+                By booking, you agree this is a demo site.
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact" aria-label="Contact">
+        <div class="container">
+          <div class="contact">
+            <div class="contact-card">
+              <h2>Contact</h2>
+              <p class="muted">Call, text, or drop in.</p>
+              <div class="contact-row">
+                <div class="chip">Phone</div>
+                <div>(555) 010-2040</div>
+              </div>
+              <div class="contact-row">
+                <div class="chip">Address</div>
+                <div>101 Main St, Your City</div>
+              </div>
+              <div class="contact-row">
+                <div class="chip">Hours</div>
+                <div>Mon–Sat 10am–7pm • Sun 11am–4pm</div>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="kicker">What people say</div>
+              <div class="h2">Fast, friendly, consistent.</div>
+              <div class="quotes">
+                <blockquote>
+                  “Best fade in town — in and out in 30 minutes.”
+                  <footer class="muted">— Jordan</footer>
+                </blockquote>
+                <blockquote>
+                  “Super clean shop and great attention to detail.”
+                  <footer class="muted">— Sam</footer>
+                </blockquote>
+              </div>
+              <a class="btn btn-ghost" href="#book">Book like a regular</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div>
+          <div class="brand-name">Clip &amp; Co</div>
+          <div class="muted">Demo haircut store website</div>
+        </div>
+        <div class="muted">© <span id="year"></span> Clip &amp; Co</div>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
+

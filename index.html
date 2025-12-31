@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="DogMart — simple dog marketplace with random dog photos." />
+    <title>DogMart — Find Your New Best Friend</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#dogs">Skip to listings</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">DM</div>
+          <div class="brand-text">
+            <div class="brand-name">DogMart</div>
+            <div class="brand-tagline">Simple. Friendly. Adopt-ready.</div>
+          </div>
+        </div>
+
+        <nav class="nav" aria-label="Primary">
+          <a href="#dogs">Dogs</a>
+          <a href="#how">How it works</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+
+        <div class="header-actions">
+          <button class="btn btn-ghost" id="refreshPhotosBtn" type="button">
+            Refresh photos
+          </button>
+          <button class="btn btn-primary" id="openCartBtn" type="button" aria-haspopup="dialog">
+            Cart <span class="cart-badge" id="cartCount">0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <h1>Meet your new best friend.</h1>
+            <p>
+              Browse a small selection of happy, healthy pups. Photos are randomly pulled each time
+              you load the page.
+            </p>
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="#dogs">Browse dogs</a>
+              <a class="btn btn-ghost" href="#how">How it works</a>
+            </div>
+            <div class="pill-row" aria-label="Highlights">
+              <div class="pill">Vet-checked</div>
+              <div class="pill">2-day pickup window</div>
+              <div class="pill">30-day support</div>
+            </div>
+          </div>
+
+          <div class="hero-card" role="region" aria-label="Featured dog">
+            <div class="hero-photo">
+              <img
+                id="featuredImg"
+                alt="Random featured dog photo"
+                loading="lazy"
+                width="900"
+                height="650"
+              />
+            </div>
+            <div class="hero-card-body">
+              <div class="hero-card-title">
+                <div>
+                  <div class="kicker">Featured</div>
+                  <div class="h2">Today’s spotlight pup</div>
+                </div>
+                <div class="price-tag" id="featuredPrice">$—</div>
+              </div>
+              <div class="meta-row" id="featuredMeta" aria-label="Featured details"></div>
+              <button class="btn btn-primary btn-full" type="button" id="featuredAddBtn">
+                Add to cart
+              </button>
+              <p class="fineprint">
+                Demo store: no real sales. For a real build, we can add checkout + inventory.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="dogs" aria-label="Dog listings">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2>Available dogs</h2>
+              <p class="muted">Each card uses a random dog image.</p>
+            </div>
+            <div class="filters">
+              <label class="field">
+                <span>Sort</span>
+                <select id="sortSelect">
+                  <option value="recommended">Recommended</option>
+                  <option value="price_asc">Price: Low → High</option>
+                  <option value="price_desc">Price: High → Low</option>
+                  <option value="age_asc">Age: Young → Old</option>
+                  <option value="age_desc">Age: Old → Young</option>
+                </select>
+              </label>
+              <label class="field">
+                <span>Max price</span>
+                <input id="maxPriceInput" type="number" inputmode="numeric" min="0" step="50" placeholder="e.g. 1200" />
+              </label>
+              <button class="btn btn-ghost" type="button" id="clearFiltersBtn">Clear</button>
+            </div>
+          </div>
+
+          <div class="grid" id="dogGrid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="how" aria-label="How it works">
+        <div class="container">
+          <h2>How it works</h2>
+          <div class="steps">
+            <div class="step">
+              <div class="step-num">1</div>
+              <div>
+                <div class="step-title">Browse</div>
+                <div class="muted">Pick a pup you like and add to cart.</div>
+              </div>
+            </div>
+            <div class="step">
+              <div class="step-num">2</div>
+              <div>
+                <div class="step-title">Reserve</div>
+                <div class="muted">This demo “reserves” locally in your browser.</div>
+              </div>
+            </div>
+            <div class="step">
+              <div class="step-num">3</div>
+              <div>
+                <div class="step-title">Pickup</div>
+                <div class="muted">In a real store, we’d confirm schedule + paperwork.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="faq" aria-label="FAQ">
+        <div class="container">
+          <h2>FAQ</h2>
+          <div class="faq">
+            <details>
+              <summary>Are these real dogs for sale?</summary>
+              <p>No—this is a sample site. The photos are random and the catalog is demo data.</p>
+            </details>
+            <details>
+              <summary>Where do the images come from?</summary>
+              <p>
+                The page fetches random dog images from the public
+                <a href="https://dog.ceo/dog-api/" target="_blank" rel="noreferrer">Dog CEO API</a>,
+                with a simple fallback if it’s unavailable.
+              </p>
+            </details>
+            <details>
+              <summary>Can you add payments and a real backend?</summary>
+              <p>Yes—Stripe checkout, inventory, admin panel, and delivery scheduling are common next steps.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div>
+          <div class="brand-name">DogMart</div>
+          <div class="muted">Demo storefront • Random dog photos • Static site</div>
+        </div>
+        <div class="muted">© <span id="year"></span> DogMart</div>
+      </div>
+    </footer>
+
+    <div class="modal-backdrop" id="modalBackdrop" hidden></div>
+
+    <dialog class="modal" id="cartDialog" aria-label="Cart">
+      <div class="modal-head">
+        <div>
+          <div class="kicker">Cart</div>
+          <div class="h2">Your picks</div>
+        </div>
+        <button class="icon-btn" id="closeCartBtn" type="button" aria-label="Close cart">✕</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="cart-list" id="cartList"></div>
+        <div class="cart-summary">
+          <div class="row">
+            <span class="muted">Items</span>
+            <span id="cartItemsLabel">0</span>
+          </div>
+          <div class="row">
+            <span class="muted">Total</span>
+            <span class="total" id="cartTotal">$0</span>
+          </div>
+          <button class="btn btn-primary btn-full" type="button" id="checkoutBtn">Checkout (demo)</button>
+          <button class="btn btn-ghost btn-full" type="button" id="clearCartBtn">Clear cart</button>
+          <p class="fineprint">Checkout is a demo alert—no payment processing.</p>
+        </div>
+      </div>
+    </dialog>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
